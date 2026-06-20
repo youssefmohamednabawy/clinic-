@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<meta http-equiv="Expires" content="0">
+<title>Dr. Nermen Safwat | Premium Dermatology & Aesthetic Medicine</title>
+<meta name="description" content="Board-certified dermatology and non-surgical aesthetic clinic. Real results, precise treatment plans, and online booking. Experience luxury skincare with science-backed results.">
+<meta name="keywords" content="dermatology, aesthetic medicine, chemical peels, botox, laser treatment, acne treatment, skincare clinic">
+<meta name="author" content="Dr. Nermen Safwat">
+<meta property="og:title" content="Dr. Nermen Safwat | Premium Dermatology Clinic">
+<meta property="og:description" content="Board-certified dermatology and non-surgical aesthetic clinic. Real results, precise treatment plans.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#6B1E2E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,500&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<link rel="stylesheet" href="style.css?v=8">
+</head>
+<body>
+
+<!-- Page Loader -->
+<div class="page-loader" id="pageLoader">
+  <div class="loader-content">
+    <div class="loader-logo">
+      <span class="loader-name">Dr. Nermen Safwat</span>
+      <span class="loader-sub">DERMATOLOGY & AESTHETICS</span>
+    </div>
+    <div class="loader-bar"><div class="loader-fill"></div></div>
+  </div>
+</div>
+
+<!-- Custom Cursor -->
+<div class="cursor-dot" id="cursorDot"></div>
+<div class="cursor-glow" id="cursorGlow"></div>
+
+<!-- Grain Overlay -->
+<div class="grain-overlay"></div>
+
+<header>
+  <nav>
+    <div class="logo"><img src="./logo.png" alt="Dr. Nermen Safwat Logo" class="logo-img">Dr. Nermen Safwat<span class="dot"> &middot; </span><small>DERMATOLOGY &amp; AESTHETICS</small></div>
+    <div class="nav-links" id="navLinks">
+      <button class="nav-close" id="navClose" aria-label="Close menu">&times;</button>
+      <a href="#about">About</a>
+      <a href="#services">Treatments</a>
+      <a href="procedures/index.html">Procedures</a>
+      <a href="#results">Results</a>
+      <a href="#testimonials">Reviews</a>
+      <a href="#faq">FAQ</a>
+      <a href="#booking" class="btn nav-cta">Book Consultation</a>
+    </div>
+    <div class="nav-overlay" id="navOverlay"></div>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">&#9776;</button>
+  </nav>
+</header>
+
+<section class="hero" id="hero">
+  <!-- Floating 3D Particles -->
+  <div class="hero-particles" id="heroParticles"></div>
+  <div class="hero-grid">
+    <div class="hero-copy" data-animate="hero-text">
+      <div class="eyebrow"><span class="eyebrow-line"></span>Board-Certified Dermatology Clinic</div>
+      <h1 class="hero-title">
+        <span class="title-line"><span class="title-word">Skin care</span> <span class="title-word">that's</span></span>
+        <span class="title-line"><em>precise</em><span class="title-word">,</span></span>
+        <span class="title-line"><span class="title-word">not guesswork.</span></span>
+      </h1>
+      <p class="hero-desc">Accurate diagnosis, a treatment plan built around your skin, and results we document with you — from your first consultation to your last session.</p>
+      <div class="hero-actions">
+        <a href="#booking" class="btn btn-primary btn-float">Book Your First Visit</a>
+        <a href="#results" class="btn btn-secondary">View Real Results</a>
+      </div>
+      <div class="hero-numbers">
+        <div class="stat-item"><b class="counter" data-target="3">0</b><span>Years in Practice</span></div>
+        <div class="stat-item"><b class="counter" data-target="1200">0</b><span>Cases Treated</span></div>
+        <div class="stat-item"><b>4.9<span class="stat-suffix"> / 5</span></b><span>Patient Rating</span></div>
+      </div>
+    </div>
+    <div class="hero-visual" data-animate="hero-image">
+      <div class="hero-depth-layer depth-1"></div>
+      <div class="hero-frame"></div>
+      <img src="./img 9.png" alt="Dr. Nermen Safwat Dermatology Clinic" loading="eager">
+    </div>
+  </div>
+</section>
+
+<div class="marquee-band">
+  <div class="marquee-track">
+    <span>Chemical Peels</span><span class="m-dot">&middot;</span><span>Botox &amp; Fillers</span><span class="m-dot">&middot;</span><span>Medical Laser</span><span class="m-dot">&middot;</span><span>Acne Treatment</span><span class="m-dot">&middot;</span><span>Mesotherapy</span><span class="m-dot">&middot;</span><span>Thread Lifting</span><span class="m-dot">&middot;</span>
+    <span>Chemical Peels</span><span class="m-dot">&middot;</span><span>Botox &amp; Fillers</span><span class="m-dot">&middot;</span><span>Medical Laser</span><span class="m-dot">&middot;</span><span>Acne Treatment</span><span class="m-dot">&middot;</span><span>Mesotherapy</span><span class="m-dot">&middot;</span><span>Thread Lifting</span><span class="m-dot">&middot;</span>
+  </div>
+</div>
+
+<section class="section" id="about">
+  <div class="wrap about">
+    <div class="about-img" data-animate="fade-right">
+      <div class="frame"></div>
+      <img src="./img 10.png" alt="Dr. Nermen Safwat" loading="lazy">
+    </div>
+    <div data-animate="fade-left">
+      <div class="eyebrow"><span class="eyebrow-line"></span>Meet Your Doctor</div>
+      <h2 class="reveal-text">Dr. Nermen Safwat</h2>
+      <p class="lead">A consultant dermatologist specializing in chronic skin conditions and non-surgical aesthetic procedures. Dr. Safwat believes lasting results start with healthy skin — not just surface-level fixes.</p>
+      <ul class="credentials">
+        <li><span class="yr">PhD</span> Dermatology &amp; Cosmetic Medicine — Cairo University</li>
+        <li><span class="yr">Member</span> Egyptian Society of Dermatology &amp; Surgery</li>
+        <li><span class="yr">Fellow</span> Certified Medical &amp; Aesthetic Laser Therapy</li>
+        <li><span class="yr">Track</span> 3,200+ documented cases with measurable outcomes</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="section alt" id="services">
+  <div class="wrap">
+    <div class="section-head" data-animate="fade-up">
+      <div class="eyebrow"><span class="eyebrow-line"></span>Treatments</div>
+      <h2 class="reveal-text">Procedures chosen for your skin, not the calendar.</h2>
+      <p>Every treatment plan follows a full skin assessment — no two patients leave with the same protocol.</p>
+    </div>
+    <div class="procedures-grid">
+      <a href="./procedures/thread-lifting.html" class="procedure-card" data-animate="stagger-up">
+        <div class="proc-num">01</div>
+        <h3>Thread Lifting</h3>
+        <p>Non-surgical lifting using dissolvable PDO threads to tighten sagging skin on the face and neck with immediate visible results.</p>
+        <span class="proc-link">Learn More &rarr;</span>
+      </a>
+      <a href="./procedures/chemical-peel.html" class="procedure-card" data-animate="stagger-up">
+        <div class="proc-num">02</div>
+        <h3>Chemical Peels</h3>
+        <p>Medical-grade peels targeting pigmentation, acne scarring, and dull skin tone for renewed clarity and even texture.</p>
+        <span class="proc-link">Learn More &rarr;</span>
+      </a>
+      <a href="./procedures/nano-micro-needling.html" class="procedure-card" data-animate="stagger-up">
+        <div class="proc-num">03</div>
+        <h3>Nano &amp; Micro Needling</h3>
+        <p>Collagen induction therapy using precision needles to stimulate skin repair and improve texture, scars, and pores.</p>
+        <span class="proc-link">Learn More &rarr;</span>
+      </a>
+      <a href="./procedures/botox-fillers.html" class="procedure-card" data-animate="stagger-up">
+        <div class="proc-num">04</div>
+        <h3>Botox &amp; Fillers</h3>
+        <p>Softens fine lines and restores natural volume — subtle, never overdone. Tailored to your facial structure.</p>
+        <span class="proc-link">Learn More &rarr;</span>
+      </a>
+      <a href="./procedures/skin-booster.html" class="procedure-card" data-animate="stagger-up">
+        <div class="proc-num">05</div>
+        <h3>Skin Boosters</h3>
+        <p>Deep hydration micro-injections using hyaluronic acid and vitamins for plump, luminous, and revitalized skin.</p>
+        <span class="proc-link">Learn More &rarr;</span>
+      </a>
+      <a href="./procedures/pigmentation.html" class="procedure-card" data-animate="stagger-up">
+        <div class="proc-num">06</div>
+        <h3>Pigmentation Treatment</h3>
+        <p>Targeted protocols for melasma, dark spots, and uneven skin tone using combined peel and laser therapy.</p>
+        <span class="proc-link">Learn More &rarr;</span>
+      </a>
+      <a href="./procedures/acne-treatment.html" class="procedure-card" data-animate="stagger-up">
+        <div class="proc-num">07</div>
+        <h3>Acne Treatment</h3>
+        <p>A complete protocol for active breakouts and post-acne marks — medical-grade products with lasting results.</p>
+        <span class="proc-link">Learn More &rarr;</span>
+      </a>
+      <a href="./procedures/laser-therapy.html" class="procedure-card" data-animate="stagger-up">
+        <div class="proc-num">08</div>
+        <h3>Laser Therapy</h3>
+        <p>Hair removal, vascular treatment, and dark spot correction with medical-grade precision laser technology.</p>
+        <span class="proc-link">Learn More &rarr;</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- Real Results Gallery Section -->
+<section class="section" id="results">
+  <div class="wrap">
+    <div class="section-head center" data-animate="fade-up">
+      <div class="eyebrow eyebrow-center"><span class="eyebrow-line"></span>Real Results</div>
+      <h2 class="reveal-text">Transformations that speak for themselves</h2>
+      <p>Every image is published with the patient's explicit written consent.</p>
+    </div>
+    <div class="results-filters" data-animate="fade-up">
+      <button class="rfilter-btn active" data-filter="all">All</button>
+      <button class="rfilter-btn" data-filter="peels">Chemical Peels</button>
+      <button class="rfilter-btn" data-filter="botox">Botox</button>
+      <button class="rfilter-btn" data-filter="laser">Laser</button>
+      <button class="rfilter-btn" data-filter="acne">Acne</button>
+    </div>
+    <div class="results-grid" id="resultsGrid">
+      <div class="result-card tilt-card" data-category="peels" data-animate="stagger-up">
+        <div class="result-img">
+          <img src="./img 1.png" alt="Chemical Peel Result 1" loading="lazy">
+          <div class="result-overlay">
+            <span class="result-tag">Chemical Peels</span>
+            <span class="result-title">Pigmentation Correction — 4 Sessions</span>
+          </div>
+        </div>
+      </div>
+      <div class="result-card tilt-card" data-category="botox" data-animate="stagger-up">
+        <div class="result-img">
+          <img src="./img 2.jpeg" alt="Botox Result 1" loading="lazy">
+          <div class="result-overlay">
+            <span class="result-tag">Botox</span>
+            <span class="result-title">Forehead Lines — Single Session</span>
+          </div>
+        </div>
+      </div>
+      <div class="result-card tilt-card" data-category="laser" data-animate="stagger-up">
+        <div class="result-img">
+          <img src="./img 3.png" alt="Laser Result 1" loading="lazy">
+          <div class="result-overlay">
+            <span class="result-tag">Laser</span>
+            <span class="result-title">Dark Spot Removal — 3 Sessions</span>
+          </div>
+        </div>
+      </div>
+      <div class="result-card tilt-card" data-category="acne" data-animate="stagger-up">
+        <div class="result-img">
+          <img src="./img 4.png" alt="Acne Treatment Result 1" loading="lazy">
+          <div class="result-overlay">
+            <span class="result-tag">Acne</span>
+            <span class="result-title">Active Acne Protocol — 6 Sessions</span>
+          </div>
+        </div>
+      </div>
+      <div class="result-card tilt-card" data-category="peels" data-animate="stagger-up">
+        <div class="result-img">
+          <img src="./img 5.png" alt="Chemical Peel Result 2" loading="lazy">
+          <div class="result-overlay">
+            <span class="result-tag">Chemical Peels</span>
+            <span class="result-title">Skin Rejuvenation — 3 Sessions</span>
+          </div>
+        </div>
+      </div>
+      <div class="result-card tilt-card" data-category="laser" data-animate="stagger-up">
+        <div class="result-img">
+          <img src="./img 7.png" alt="Laser Result 2" loading="lazy">
+          <div class="result-overlay">
+            <span class="result-tag">Laser</span>
+            <span class="result-title">Vascular Lesion — 2 Sessions</span>
+          </div>
+        </div>
+      </div>
+      <div class="result-card tilt-card" data-category="botox" data-animate="stagger-up">
+        <div class="result-img">
+          <img src="./img 8.png" alt="Botox Result 2" loading="lazy">
+          <div class="result-overlay">
+            <span class="result-tag">Botox</span>
+            <span class="result-title">Crow's Feet — Single Session</span>
+          </div>
+        </div>
+      </div>
+      <div class="result-card tilt-card" data-category="acne" data-animate="stagger-up">
+        <div class="result-img">
+          <img src="./img 6.png" alt="Acne Treatment Result 2" loading="lazy">
+          <div class="result-overlay">
+            <span class="result-tag">Acne</span>
+            <span class="result-title">Post-Acne Scars — 5 Sessions</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <p class="consent-note">All images shared with patient's written consent. Individual results may vary.</p>
+  </div>
+</section>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox">
+  <button class="lightbox-close" id="lightboxClose">&times;</button>
+  <div class="lightbox-content">
+    <img src="" alt="Result preview" id="lightboxImg">
+    <div class="lightbox-info" id="lightboxInfo"></div>
+  </div>
+</div>
+
+<section class="section alt" id="gallery">
+  <div class="wrap">
+    <div class="section-head center" data-animate="fade-up">
+      <div class="eyebrow eyebrow-center"><span class="eyebrow-line"></span>Before &amp; After</div>
+      <h2 class="reveal-text">Drag to compare the difference</h2>
+      <p>Real patient results, documented with precision and care.</p>
+    </div>
+    <div class="ba-slider-wrapper" data-animate="fade-up">
+      <div class="ba-slider" id="baSlider">
+        <span class="ba-tag tag-before">Before</span>
+        <span class="ba-tag tag-after">After</span>
+        <img class="ba-before" src="https://images.unsplash.com/photo-1571942676516-bcab84649e44?q=80&w=900&auto=format&fit=crop" alt="Before treatment">
+        <div class="ba-after-wrap" id="baAfterWrap">
+          <img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?q=80&w=900&auto=format&fit=crop" alt="After treatment">
+        </div>
+        <div class="ba-handle" id="baHandle">&harr;</div>
+      </div>
+      <p class="ba-caption">Chemical Peel Series — 4 sessions / 6-week protocol</p>
+    </div>
+  </div>
+</section>
+
+<!-- Skin Quiz Section -->
+<section class="section" id="skinQuiz">
+  <div class="wrap">
+    <div class="section-head center" data-animate="fade-up">
+      <div class="eyebrow eyebrow-center"><span class="eyebrow-line"></span>Find Your Treatment</div>
+      <h2 class="reveal-text">Not sure which procedure is right for you?</h2>
+      <p>Answer 4 quick questions and we'll recommend the best treatment for your skin.</p>
+    </div>
+    <div class="quiz-container" data-animate="fade-up" id="quizContainer">
+      <div class="quiz-progress"><div class="quiz-progress-fill" id="quizProgressFill"></div></div>
+      <div class="quiz-step active" data-step="1">
+        <h3 class="quiz-question">What is your main skin concern?</h3>
+        <div class="quiz-options">
+          <button class="quiz-option" data-value="acne">Acne</button>
+          <button class="quiz-option" data-value="pigmentation">Pigmentation</button>
+          <button class="quiz-option" data-value="wrinkles">Wrinkles &amp; Fine Lines</button>
+          <button class="quiz-option" data-value="sagging">Sagging Skin</button>
+          <button class="quiz-option" data-value="dull">Dull Skin</button>
+        </div>
+      </div>
+      <div class="quiz-step" data-step="2">
+        <h3 class="quiz-question">How would you describe your skin type?</h3>
+        <div class="quiz-options">
+          <button class="quiz-option" data-value="oily">Oily</button>
+          <button class="quiz-option" data-value="dry">Dry</button>
+          <button class="quiz-option" data-value="combination">Combination</button>
+          <button class="quiz-option" data-value="sensitive">Sensitive</button>
+          <button class="quiz-option" data-value="normal">Normal</button>
+        </div>
+      </div>
+      <div class="quiz-step" data-step="3">
+        <h3 class="quiz-question">What's your age range?</h3>
+        <div class="quiz-options">
+          <button class="quiz-option" data-value="20-29">20–29</button>
+          <button class="quiz-option" data-value="30-39">30–39</button>
+          <button class="quiz-option" data-value="40-49">40–49</button>
+          <button class="quiz-option" data-value="50+">50+</button>
+        </div>
+      </div>
+      <div class="quiz-step" data-step="4">
+        <h3 class="quiz-question">What's your budget preference?</h3>
+        <div class="quiz-options">
+          <button class="quiz-option" data-value="starter">Starter treatments</button>
+          <button class="quiz-option" data-value="mid">Mid-range</button>
+          <button class="quiz-option" data-value="premium">Premium</button>
+          <button class="quiz-option" data-value="no-pref">No preference</button>
+        </div>
+      </div>
+      <div class="quiz-step quiz-result" data-step="5">
+        <div class="quiz-result-icon">&#10003;</div>
+        <h3 class="quiz-result-title">We recommend:</h3>
+        <p class="quiz-result-name" id="quizResultName"></p>
+        <p class="quiz-result-desc" id="quizResultDesc"></p>
+        <a href="#booking" class="btn btn-primary" id="quizBookBtn">Book This Treatment</a>
+        <button class="quiz-retake" id="quizRetake">Take the quiz again</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="testimonials">
+  <div class="wrap">
+    <div class="section-head center" data-animate="fade-up">
+      <div class="eyebrow eyebrow-center"><span class="eyebrow-line"></span>Patient Reviews</div>
+      <h2 class="reveal-text">What patients say, in their own words</h2>
+    </div>
+    <div class="testi-grid">
+      <div class="testi-card tilt-card" data-animate="stagger-up">
+        <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p>"I noticed a difference after just three sessions. Dr. Safwat explains every step before she does it."</p>
+        <div class="testi-name">Sarah M.</div>
+      </div>
+      <div class="testi-card tilt-card" data-animate="stagger-up">
+        <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p>"Finally a clinic that doesn't rush decisions. The results exceeded what I expected."</p>
+        <div class="testi-name">Noor A.</div>
+      </div>
+      <div class="testi-card tilt-card" data-animate="stagger-up">
+        <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p>"Respectful care and genuine follow-up after every session — that's rare to find."</p>
+        <div class="testi-name">Mariam K.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section alt" id="faq">
+  <div class="wrap">
+    <div class="section-head center" data-animate="fade-up">
+      <div class="eyebrow eyebrow-center"><span class="eyebrow-line"></span>Good to Know</div>
+      <h2 class="reveal-text">Frequently asked questions</h2>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item">
+        <button class="faq-q">Do I need a consultation before booking a treatment? <span>+</span></button>
+        <div class="faq-a"><p>Yes — every new patient starts with a full skin assessment so the treatment plan is built around your actual skin condition, not a generic package.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">How many sessions will I need? <span>+</span></button>
+        <div class="faq-a"><p>It depends on the treatment and your skin's response. Dr. Safwat will give you a realistic session estimate during your consultation.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Is there downtime after laser or peel sessions? <span>+</span></button>
+        <div class="faq-a"><p>Most treatments have minimal downtime. You'll receive clear aftercare instructions and expected recovery time before your session.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Can I reschedule or cancel my appointment? <span>+</span></button>
+        <div class="faq-a"><p>Yes, please notify us at least 24 hours in advance via phone or WhatsApp to reschedule without any issue.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Instagram Feed Section -->
+<section class="section alt" id="instagram">
+  <div class="wrap">
+    <div class="section-head center" data-animate="fade-up">
+      <div class="eyebrow eyebrow-center"><span class="eyebrow-line"></span>Follow Us</div>
+      <h2 class="reveal-text">Follow Our Transformations</h2>
+      <p>Stay connected with our latest results, tips, and behind-the-scenes moments.</p>
+    </div>
+    <div class="insta-grid" data-animate="fade-up">
+      <div class="insta-tile"><span class="insta-placeholder">&#9679;</span></div>
+      <div class="insta-tile"><span class="insta-placeholder">&#9679;</span></div>
+      <div class="insta-tile"><span class="insta-placeholder">&#9679;</span></div>
+      <div class="insta-tile"><span class="insta-placeholder">&#9679;</span></div>
+      <div class="insta-tile"><span class="insta-placeholder">&#9679;</span></div>
+      <div class="insta-tile"><span class="insta-placeholder">&#9679;</span></div>
+    </div>
+    <div class="insta-cta" data-animate="fade-up">
+      <a href="https://instagram.com/dr.normin" target="_blank" rel="noopener" class="btn btn-outline">Follow @dr.normin</a>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="booking">
+  <div class="wrap">
+    <div class="booking">
+      <div>
+        <div class="eyebrow"><span class="eyebrow-line"></span>Book Now</div>
+        <h2>Your first step toward better skin.</h2>
+        <p>Fill in your details and we'll confirm your appointment within 24 hours — or book directly via WhatsApp.</p>
+        <div class="booking-info">
+          <div><b>Location</b> October Gardens, Al Hassan Mall</div>
+          <div><b>Phone</b> +20 1110150798</div>
+          <div><b>Hours</b> Daily 11 AM – 9 PM (Closed Fridays)</div>
+        </div>
+        <a class="whatsapp-link" href="https://wa.me/201110150798" target="_blank" rel="noopener">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.625.846 5.059 2.284 7.034L.789 23.492a.5.5 0 00.611.611l4.458-1.495A11.96 11.96 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-2.396 0-4.612-.782-6.41-2.105l-.447-.338-3.102 1.039 1.039-3.102-.338-.447A9.953 9.953 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+          Book via WhatsApp
+        </a>
+      </div>
+      <form id="bookingForm" novalidate>
+        <div class="form-row">
+          <div class="form-group">
+            <label class="sr-only" for="fullName">Full Name</label>
+            <input type="text" id="fullName" placeholder="Full Name" required>
+            <span class="form-error" id="nameError">Please enter your full name</span>
+          </div>
+          <div class="form-group">
+            <label class="sr-only" for="phone">Phone Number</label>
+            <input type="tel" id="phone" placeholder="Phone Number" required>
+            <span class="form-error" id="phoneError">Please enter a valid phone number</span>
+          </div>
+        </div>
+        <div class="form-group">
+          <label class="sr-only" for="email">Email (Optional)</label>
+          <input type="email" id="email" placeholder="Email (optional)">
+        </div>
+        <div class="form-group">
+          <label class="sr-only" for="treatment">Preferred Procedure</label>
+          <select id="treatment" required>
+            <option value="" disabled selected>Preferred Procedure</option>
+            <option>Thread Lifting</option>
+            <option>Chemical Peel</option>
+            <option>Nano &amp; Micro Needling</option>
+            <option>Botox / Fillers</option>
+            <option>Skin Boosters</option>
+            <option>Pigmentation Treatment</option>
+            <option>Acne Treatment</option>
+            <option>Laser Therapy</option>
+            <option>General Consultation</option>
+          </select>
+          <span class="form-error" id="treatmentError">Please select a treatment</span>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label class="sr-only" for="apptDate">Appointment Date</label>
+            <input type="date" id="apptDate" required>
+            <span class="form-error" id="dateError">Please select a date</span>
+          </div>
+          <div class="form-group">
+            <label class="sr-only" for="apptTime">Appointment Time</label>
+            <input type="time" id="apptTime" required>
+            <span class="form-error" id="timeError">Please select a time</span>
+          </div>
+        </div>
+        <div class="form-group">
+          <label class="sr-only" for="notes">Appointment Notes</label>
+          <textarea id="notes" placeholder="Any notes you'd like to add (optional)"></textarea>
+        </div>
+        <button type="submit" class="submit-btn">Confirm Booking Request</button>
+        <p class="form-msg" id="formMsg">Thank you! We'll contact you within 24 hours to confirm your appointment.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="logo"><img src="./logo.png" alt="Dr. Nermen Safwat Logo" class="logo-img">Dr. Nermen Safwat<small>DERMATOLOGY &amp; AESTHETICS</small></div>
+        <p class="footer-about">A specialized clinic for dermatology and non-surgical aesthetics — caring for your skin with science and precision.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul><li><a href="#about">About</a></li><li><a href="#services">Treatments</a></li><li><a href="procedures/index.html">Procedures</a></li><li><a href="#results">Results</a></li><li><a href="#booking">Book Now</a></li></ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul><li>+20 1110150798</li><li>info@drnermen-clinic.com</li><li>October Gardens, Al Hassan Mall</li></ul>
+      </div>
+    </div>
+    <div class="footer-bottom">&copy; 2026 Dr. Nermen Safwat Clinic. All rights reserved.</div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/201110150798?text=Hello%2C%20I%27d%20like%20to%20book%20a%20consultation%20with%20Dr.%20Nermen" target="_blank" rel="noopener" aria-label="WhatsApp">
+  <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.625.846 5.059 2.284 7.034L.789 23.492a.5.5 0 00.611.611l4.458-1.495A11.96 11.96 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-2.396 0-4.612-.782-6.41-2.105l-.447-.338-3.102 1.039 1.039-3.102-.338-.447A9.953 9.953 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+</a>
+<button class="back-top" id="backTop" aria-label="Back to top">&uarr;</button>
+
+<script src="script.js?v=2"></script>
+</body>
+</html>
